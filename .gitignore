@@ -1,0 +1,17 @@
+# Ambientes Python
+.venv/
+venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Arquivos temporários do Office
+~$*
+
+# Configurações locais
+.vscode/
